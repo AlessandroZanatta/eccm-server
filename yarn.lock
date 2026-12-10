@@ -181,10 +181,10 @@ fsevents@~2.3.3:
   resolved "https://registry.yarnpkg.com/fsevents/-/fsevents-2.3.3.tgz#cac6407785d03675a2a5e1a5305c697b347d90d6"
   integrity sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==
 
-hono@^4.7.0:
-  version "4.13.24"
-  resolved "https://registry.yarnpkg.com/hono/-/hono-4.13.24.tgz#258d63c28c52fe1f8cc8a239c0129416682e23a9"
-  integrity sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg==
+hono@^5.0.0:
+  version "5.0.1"
+  resolved "https://registry.yarnpkg.com/hono/-/hono-5.0.1.tgz#3006272f132f89203a6042041af5a89faee9b1ff"
+  integrity sha512-siurwv4W+0FS3eK2HSrvq01HB3HPC4dQCKtjiKVArZfCFgZldKjAqjrSJwjGTFY3oDjOrholT29hcV/VzMiiWw==
 
 tsx@^4.21.0:
   version "4.23.15"
