@@ -133,9 +133,9 @@
   integrity sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g==
 
 "@hono/node-server@^2.0.0":
-  version "2.1.12"
-  resolved "https://registry.yarnpkg.com/@hono/node-server/-/node-server-2.1.12.tgz#1f6c1fa096778fcce257cd08ffc9b80ad91edfde"
-  integrity sha512-OgjlUO5pFUPNRYfymDdtefyUZyzD8cEf5PspbyL/zypoJpQnJVpkllrVA52JUhIM4te4f7atommq9hqij4MqHQ==
+  version "2.1.13"
+  resolved "https://registry.yarnpkg.com/@hono/node-server/-/node-server-2.1.13.tgz#49c2d0a0c131cd07bba97791f56d14718030a1c0"
+  integrity sha512-/GunSCimhJKMmv3jREzs5qk1DlWxjETtyxlqsQBSEsG7LUUeVpD2VEwrDsCqU4jdedRodnhJpOHW/64iugnQiw==
 
 "@types/node@^25.9.1":
   version "25.9.13"
